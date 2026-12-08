@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ekspedisi Sejarah Islam: Kerajaan Khulafa’ al-Rasyidin</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--biru:#1c4e80;--biru2:#2a74b8;--hijau:#2f8f5b;--emas:#e8b730;--tanah:#b9803f;--kertas:#fff4d6;--ink:#1d2b3a;--card:#fffaf0;--bg1:#bfe6ff;--bg2:#fff0b8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f3ecd8;--card:#24384f;--kertas:#2c4560;--bg1:#102a47;--bg2:#1d3b2f;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#f3ecd8;--card:#24384f;--kertas:#2c4560;--bg1:#102a47;--bg2:#1d3b2f;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed;font-size:18px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-index:0;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 4l10 22 22 4-16 16 4 22-20-12-20 12 4-22L8 30l22-4z' fill='none' stroke='%231c4e80' stroke-width='2'/%3E%3C/svg%3E")}
+#app{position:relative;z-index:1;min-height:100%;display:flex;flex-direction:column;max-width:980px;margin:0 auto;padding:12px 14px 24px}
+.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.bar .sp{flex:1}
+.pill{background:var(--card);border:3px solid var(--biru);border-radius:999px;padding:4px 14px;font-weight:800;color:var(--biru)}
+:root[data-theme="dark"] .pill{color:var(--emas)}
+.btn{font:inherit;font-weight:800;font-size:1.05rem;border:0;border-radius:18px;padding:12px 24px;cursor:pointer;color:#fff;background:var(--hijau);box-shadow:0 5px 0 #1d6b41;transition:transform .12s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #1d6b41}
+.btn:focus-visible,.opt:focus-visible,.slot:focus-visible,.chip:focus-visible{outline:4px solid var(--emas);outline-offset:2px}
+.btn.b{background:var(--biru2);box-shadow:0 5px 0 var(--biru)}
+.btn.y{background:var(--emas);color:#3b2a00;box-shadow:0 5px 0 #a47d0c}
+.btn.r{background:#d65a3a;box-shadow:0 5px 0 #96391f}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.page{flex:1;display:flex;flex-direction:column;animation:slide .45s ease}
+@keyframes slide{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:4px solid var(--biru);border-radius:26px;padding:20px;box-shadow:0 8px 0 rgba(28,78,128,.35)}
+h1,h2,h3{margin:0 0 8px;line-height:1.1}
+.hero{text-align:center;margin:auto}
+.hero h1{font-size:clamp(2.2rem,8vw,4.4rem);font-weight:800;color:var(--biru);letter-spacing:.5px;text-shadow:3px 3px 0 var(--emas)}
+:root[data-theme="dark"] .hero h1{color:var(--kertas)}
+.hero h2{font-size:clamp(1.1rem,3.6vw,1.8rem);color:var(--hijau);font-weight:700}
+.scene{display:flex;justify-content:center;align-items:flex-end;gap:10px;font-size:clamp(2.2rem,8vw,4rem);margin:12px 0}
+.scene .m{animation:bob 3s ease-in-out infinite}.scene .m:nth-child(2n){animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.guide{display:flex;align-items:flex-end;gap:10px;margin:12px 0}
+.guide .av{font-size:3.2rem;animation:bob 2.5s infinite;filter:drop-shadow(0 4px 0 rgba(0,0,0,.2))}
+.guide .say{background:var(--card);border:3px solid var(--tanah);border-radius:20px 20px 20px 4px;padding:10px 16px;flex:1;font-weight:500}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:auto 0}
+.mbtn{font:inherit;cursor:pointer;border:4px solid var(--biru);border-radius:26px;padding:22px 10px;background:var(--card);color:var(--ink);box-shadow:0 8px 0 rgba(28,78,128,.4);transition:transform .15s}
+.mbtn:hover{transform:translateY(-4px) rotate(-1deg)}
+.mbtn:focus-visible{outline:4px solid var(--emas)}
+.mbtn .ic{font-size:3rem;display:block}.mbtn b{font-size:1.5rem}.mbtn small{display:block;opacity:.8}
+.mbtn:nth-child(1){background:linear-gradient(#fff6cf,var(--card))}.mbtn:nth-child(2){background:linear-gradient(#d9f3e4,var(--card))}
+.mbtn:nth-child(3){background:linear-gradient(#d6ebff,var(--card))}.mbtn:nth-child(4){background:linear-gradient(#ffe2cf,var(--card))}
+ul.l{margin:6px 0;padding-left:1.1em}ul.l li{margin:5px 0}
+.kal{font-family:"Amiri","Traditional Arabic",serif;direction:rtl;font-size:2rem;color:var(--biru);text-align:center;background:var(--kertas);border:3px dashed var(--emas);border-radius:16px;padding:8px;margin:8px 0}
+:root[data-theme="dark"] .kal{color:var(--emas)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tag{background:var(--emas);color:#3b2a00;border-radius:12px;padding:2px 12px;font-weight:800;font-size:.95rem}
+.tag.g{background:var(--hijau);color:#fff}.tag.b{background:var(--biru2);color:#fff}
+.tl{display:flex;flex-direction:column;gap:0;border-left:6px solid var(--emas);margin:10px 0 10px 14px;padding-left:18px}
+.tl div{position:relative;padding:8px 0}.tl div::before{content:"";position:absolute;left:-31px;top:14px;width:16px;height:16px;border-radius:50%;background:var(--hijau);border:3px solid var(--card)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}.dots i{width:12px;height:12px;border-radius:50%;background:#9bb;opacity:.5}.dots i.on{background:var(--emas);opacity:1;transform:scale(1.3)}
+.vid{aspect-ratio:16/9;background:#10202f;border:6px solid var(--tanah);border-radius:20px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#cfe;text-align:center}
+.vid iframe{width:100%;height:100%;border:0}
+.vrow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.vrow input{flex:1;min-width:180px;font:inherit;border:3px solid var(--biru);border-radius:14px;padding:10px;background:var(--card);color:var(--ink)}
+.q{font-size:1.3rem;font-weight:700;margin-bottom:12px}
+.clue{background:var(--kertas);border:3px dashed var(--tanah);border-radius:18px;padding:14px;font-size:1.2rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.opt{font:inherit;font-weight:700;font-size:1.1rem;padding:14px 8px;border-radius:18px;border:4px solid var(--biru2);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 5px 0 rgba(28,78,128,.35)}
+.opt.ok{background:#bdf0cf;border-color:var(--hijau);color:#0c3b20}.opt.no{background:#ffd0c4;border-color:#d65a3a;color:#5a1606}
+.fb{margin-top:14px;padding:12px 16px;border-radius:16px;font-weight:500;display:none}
+.fb.show{display:block;animation:pop .35s}.fb.ok{background:#bdf0cf;color:#0c3b20}.fb.no{background:#ffd9cf;color:#5a1606}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.slot{min-height:84px;border:4px dashed var(--tanah);border-radius:16px;background:var(--kertas);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;padding:4px;cursor:pointer;position:relative}
+.slot em{position:absolute;top:2px;left:8px;font-style:normal;font-weight:800;color:var(--tanah)}
+.slot.ok{border-color:var(--hijau);background:#d3f5e0;color:#0c3b20}.slot.no{border-color:#d65a3a;background:#ffddd3;color:#5a1606}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:56px}
+.chip{font:inherit;font-weight:800;background:var(--emas);color:#3b2a00;border:3px solid #a47d0c;border-radius:14px;padding:10px 14px;cursor:grab}
+.chip.sel{outline:4px solid var(--biru2)}
+.big{font-size:clamp(3rem,14vw,5rem);font-weight:800;color:var(--hijau);text-align:center}
+.stars{font-size:2.6rem;text-align:center}
+.cf{position:fixed;top:-30px;font-size:1.8rem;pointer-events:none;z-index:9;animation:fall 2.2s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+.prog{height:14px;border-radius:9px;background:rgba(0,0,0,.15);overflow:hidden;flex:1;min-width:90px;border:2px solid var(--biru)}
+.prog i{display:block;height:100%;background:var(--hijau);transition:width .4s}
+.jr{position:relative;height:170px;border-radius:26px;border:4px solid var(--biru);overflow:hidden;margin-bottom:12px;box-shadow:0 8px 0 rgba(28,78,128,.35)}
+.jr .sun{position:absolute;top:10px;right:18px;font-size:2.6rem}
+.jr .cl{position:absolute;font-size:2rem;opacity:.85;animation:drift 20s linear infinite}.jr .c1{top:14px}.jr .c2{top:56px;animation-duration:30s;animation-delay:-12s}
+@keyframes drift{from{left:-10%}to{left:105%}}
+.jr .dn{position:absolute;left:0;right:0;bottom:0;height:80px}.jr .dn svg{width:100%;height:100%;display:block}
+.jr .lk{position:absolute;bottom:54px;right:8%;font-size:3rem;filter:drop-shadow(0 3px 0 rgba(0,0,0,.2))}
+.jr .lk2{position:absolute;bottom:54px;left:10%;font-size:2.2rem}
+.jr .loc{position:absolute;top:10px;left:12px;background:var(--card);border:3px solid var(--tanah);border-radius:999px;padding:2px 14px;font-weight:800;color:var(--ink)}
+.jr .trk{position:absolute;left:0;right:0;bottom:12px;height:40px}
+.jr .line{position:absolute;left:4%;right:4%;top:24px;border-top:4px dotted #fff}
+.jr .stp{position:absolute;top:18px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;border:3px solid var(--biru)}.jr .stp.on{background:var(--emas)}
+.jr .camel{position:absolute;top:-8px;font-size:2.1rem;margin-left:-17px;transform:scaleX(-1);transition:left 1.2s ease-in-out}
+.mapw{max-width:520px;width:100%;margin:0 auto;border:4px solid var(--biru);border-radius:26px;overflow:hidden;background:linear-gradient(#bfe6ff 0,#fff0c2 22%,#f0d9a0 60%,#d9b872);box-shadow:0 8px 0 rgba(28,78,128,.35)}
+.mapw svg{display:block;width:100%;height:auto;max-height:74vh}
+.ban{max-width:520px;width:100%;margin:10px auto 0;text-align:center;position:sticky;bottom:8px}
+.shk{animation:shk .35s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes shk{25%{transform:rotate(-10deg) scale(1.15)}75%{transform:rotate(10deg) scale(1.15)}}
+@media (max-width:560px){body{font-size:16px}.menu{gap:10px}.mbtn{padding:16px 6px}.slots{grid-template-columns:1fr 1fr}.opts,.tf{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ban .btn{touch-action:none;user-select:none;margin-top:8px;padding:12px 20px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const $=s=>document.querySelector(s),app=$("#app");
+const SH={n:"Abu Bakar al-Siddiq",a:"أبو بكر الصديق"},K=[
+{id:"ab",nama:"Saidina Abu Bakar al-Siddiq RA",ar:"أبو بكر الصديق",ik:"🌙",gel:"al-Siddiq",tem:"11–13H (632–634M)",lama:"Kira-kira 2 tahun 3 bulan",bio:["Nama sebenar: Abdullah bin Abi Quhafah.","Sahabat paling akrab Nabi SAW dan menemani Baginda ketika Hijrah.","Wafat di Madinah."],sum:["Memerangi golongan murtad, nabi palsu dan penolak zakat (Perang Riddah).","Mengarahkan pengumpulan wahyu al-Quran selepas Perang Yamamah.","Menghantar angkatan tentera ke Syam.","Melantik Umar sebagai pengganti."]},
+{id:"um",nama:"Saidina Umar bin al-Khattab RA",ar:"عمر بن الخطاب",ik:"⚖️",gel:"al-Faruq, Amirul Mukminin",tem:"13–23H (634–644M)",lama:"Kira-kira 10 tahun",bio:["Digelar al-Faruq kerana tegas membezakan antara yang benar dan batil.","Khalifah pertama yang menggunakan gelaran Amirul Mukminin.","Wafat dibunuh ketika solat Subuh."],sum:["Memulakan kalendar Hijrah.","Menubuhkan Baitulmal dan diwan.","Pembukaan Syam, Baitulmaqdis, Parsi dan Mesir.","Mengemas pentadbiran wilayah dan kehakiman."]},
+{id:"ut",nama:"Saidina Uthman bin Affan RA",ar:"عثمان بن عفان",ik:"📖",gel:"Zun Nurain",tem:"23–35H (644–656M)",lama:"Kira-kira 12 tahun",bio:["Digelar Zun Nurain kerana berkahwin dengan dua orang puteri Nabi SAW.","Terkenal dengan sifat pemalu dan dermawan.","Wafat dibunuh oleh pemberontak di rumahnya di Madinah."],sum:["Menyeragamkan mushaf al-Quran (Mushaf Uthmani).","Membina angkatan laut Islam.","Memperluas Masjid Nabawi dan Masjidil Haram.","Meneruskan pembukaan ke Afrika Utara dan Cyprus."]},
+{id:"al",nama:"Saidina Ali bin Abi Talib RA",ar:"علي بن أبي طالب",ik:"🛡️",gel:"Abu Turab",tem:"35–40H (656–661M)",lama:"Kira-kira 4 tahun 9 bulan",bio:["Sepupu dan menantu Nabi SAW.","Antara golongan terawal memeluk Islam dalam kalangan kanak-kanak.","Wafat dibunuh oleh Abdul Rahman bin Muljam."],sum:["Terkenal dengan ilmu, keberanian dan keadilan.","Menjadikan Kufah sebagai pusat pemerintahan.","Berusaha menjaga perpaduan ketika berlaku fitnah dan perpecahan.","Menjadi khalifah keempat dan terakhir Khulafa’ al-Rasyidin."]}];
+const NAMA=K.map(k=>k.nama);
+const A1=[["Sahabat paling akrab Nabi SAW. Beliau menjadi khalifah pertama dan memerangi golongan murtad.",0],["Digelar al-Faruq. Kalendar Hijrah dimulakan dan Baitulmaqdis dibuka pada zamannya.",1],["Digelar Zun Nurain. Mushaf al-Quran diseragamkan pada zamannya.",2],["Sepupu dan menantu Nabi SAW. Beliau menjadikan Kufah pusat pemerintahan.",3],["Beliau mengarahkan wahyu al-Quran dikumpulkan selepas Perang Yamamah.",0]];
+const A2=[["Khulafa’ al-Rasyidin bermaksud para khalifah yang mendapat petunjuk.",1,"Betul. Mereka ialah khalifah yang mengikut jalan Nabi SAW."],["Saidina Umar ialah khalifah pertama selepas Rasulullah SAW.",0,"Salah. Khalifah pertama ialah Saidina Abu Bakar al-Siddiq RA."],["Mushaf Uthmani diseragamkan pada zaman Saidina Uthman RA.",1,"Betul. Salinan mushaf dihantar ke wilayah-wilayah Islam."],["Kalendar Hijrah dimulakan pada zaman Saidina Abu Bakar RA.",0,"Salah. Kalendar Hijrah dimulakan pada zaman Saidina Umar RA."],["Saidina Ali RA ialah khalifah keempat Khulafa’ al-Rasyidin.",1,"Betul. Beliau memerintah dari 35H hingga 40H."],["Saidina Abu Bakar RA memerintah selama kira-kira 10 tahun.",0,"Salah. Beliau memerintah sekitar 2 tahun 3 bulan (11–13H)."]];
+const TOTAL=A1.length+A2.length+1,MAXS=A1.length+A2.length+4;
+const G={a:"Salam! Saya Si Unta, pemandu ekspedisi anda. Tekan START untuk bermula!",menu:"Pilih satu pintu pengembaraan. Mulakan dengan TUJUAN!",tujuan:"Inilah matlamat pembelajaran kita hari ini.",materi:"Baca kad demi kad. Tekan NEXT untuk teruskan.",video:"Tonton video, kemudian uji diri anda di kuiz.",kuiz:"Bersedia? Jawab dengan teliti dan kumpul bintang!"};
+let st={},slideI=0;
+/* bunyi */
+let AC;function beep(f,d=.15,t="sine",delay=0){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.setValueAtTime(.15,AC.currentTime+delay);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+delay+d);o.connect(g);g.connect(AC.destination);o.start(AC.currentTime+delay);o.stop(AC.currentTime+delay+d)}catch(e){}}
+const sOK=()=>{beep(660,.12);beep(880,.2,"sine",.12)},sNO=()=>beep(180,.3,"sawtooth"),sCl=()=>beep(520,.07,"square");
+function confetti(){const e=["⭐","🌟","✨","🌙","🎉"];for(let i=0;i<22;i++){const s=document.createElement("span");s.className="cf";s.textContent=e[i%5];s.style.left=Math.random()*100+"vw";s.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),3000)}}
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const bar=(back,extra="")=>`<div class="bar"><button class="btn y" onclick="sCl();go('home')" aria-label="Laman utama">🏠 HOME</button>${back?`<button class="btn b" onclick="sCl();go('${back}')">◀ BACK</button>`:""}<span class="sp"></span>${extra}</div>`;
+const guide=m=>`<div class="guide"><div class="av" aria-hidden="true">🐪</div><div class="say"><b>Si Unta:</b> ${m}</div></div>`;
+function go(p){st.page=p;render()}
+function render(){const p=st.page||"home";const h={home,menu,tujuan,materi,video,kuiz,peta,guru,a1,a2,a3,hasil}[p]();app.innerHTML=`<div class="page" key="${p}">${h}</div>`;if(p==="a3")initA3();if(p==="peta")setupMap();if(p==="home")chkGuru();if(p==="guru")loadGuru();window.scrollTo(0,0);
+if(["peta","a1","a2","a3","hasil"].includes(p)){const t=TH[LOK[Math.min(p==="hasil"?TOTAL:p==="peta"?st.tgt:st.step,LOK.length-1)][2]];document.body.style.backgroundImage=`linear-gradient(160deg,${t[0]},${t[1]})`}else document.body.style.backgroundImage="";
+const cm=$("#cm");if(cm)setTimeout(()=>{cm.style.left=cm.dataset.to+"%"},60)}
+function home(){return`<div class="hero"><div class="scene" aria-hidden="true"><span class="m">🕌</span><span class="m">🗺️</span><span class="m">🏰</span><span class="m">📜</span><span class="m">🌴</span></div>
+<h1>EKSPEDISI SEJARAH ISLAM</h1><h2>MENGENALI KERAJAAN KHULAFA’ AL-RASYIDIN</h2>
+<div class="kal">الخلفاء الراشدون</div>${guide(G.a)}
+<button class="btn" style="font-size:1.8rem;padding:16px 56px" onclick="sCl();go('menu')">▶ START</button><div id="gr" style="margin-top:14px"></div></div>`}
+function menu(){return bar()+guide(G.menu)+`<div class="menu">
+<button class="mbtn" onclick="sCl();go('tujuan')"><span class="ic">🎯</span><b>TUJUAN</b><small>Objektif pembelajaran</small></button>
+<button class="mbtn" onclick="sCl();slideI=0;go('materi')"><span class="ic">📚</span><b>MATERI</b><small>Nota &amp; garis masa</small></button>
+<button class="mbtn" onclick="sCl();go('video')"><span class="ic">🎬</span><b>VIDEO</b><small>Tonton &amp; belajar</small></button>
+<button class="mbtn" onclick="sCl();go('kuiz')"><span class="ic">🧩</span><b>KUIZ</b><small>Uji kefahaman</small></button></div>`}
+function tujuan(){return bar("menu")+guide(G.tujuan)+`<div class="card"><h2>🎯 Tujuan Pembelajaran</h2><p>Pada akhir pembelajaran, murid dapat:</p><ul class="l"><li>Menyatakan maksud Khulafa’ al-Rasyidin.</li><li>Menyenaraikan empat orang khalifah mengikut urutan.</li><li>Menjelaskan sejarah ringkas pemerintahan setiap khalifah.</li><li>Mengenal pasti sumbangan dan keunggulan setiap khalifah.</li></ul>
+<div class="nav"><span></span><button class="btn" onclick="sCl();slideI=0;go('materi')">NEXT ▶</button></div></div>`}
+const SL=[
+()=>`<h2>📘 Maksud Khulafa’ al-Rasyidin</h2><div class="kal">الخلفاء الراشدون</div><p><b>Khulafa’</b> bermaksud para khalifah (pengganti). <b>Rasyidin</b> bermaksud yang mendapat petunjuk.</p><p>Maknanya: empat orang khalifah yang memimpin umat Islam selepas wafatnya Rasulullah SAW dengan berpandukan al-Quran dan sunnah.</p>`,
+()=>`<h2>🗺️ Latar Belakang Pemerintahan</h2><ul class="l"><li>Rasulullah SAW wafat pada tahun 11H (632M).</li><li>Umat Islam bermesyuarat di Saqifah Bani Sa’idah dan melantik Abu Bakar RA.</li><li>Pemerintahan berlangsung kira-kira 30 tahun (11–40H).</li><li>Pusat pemerintahan di Madinah, kemudian Kufah pada zaman Ali RA.</li><li>Wilayah Islam berkembang pesat ke Syam, Parsi, Mesir dan Afrika Utara.</li></ul>`,
+...K.map(k=>()=>`<h2>${k.ik} ${k.nama}</h2><div class="kal">${k.ar}</div><div class="chips"><span class="tag">Gelaran: ${k.gel}</span><span class="tag g">${k.tem}</span><span class="tag b">${k.lama}</span></div><h3>Biodata ringkas</h3><ul class="l">${k.bio.map(x=>`<li>${x}</li>`).join("")}</ul><h3>Sumbangan</h3><ul class="l">${k.sum.map(x=>`<li>${x}</li>`).join("")}</ul>`),
+()=>`<h2>⏳ Garis Masa Pemerintahan</h2><div class="tl">${K.map((k,i)=>`<div><b>${i+1}. ${k.nama.replace(" RA","")}</b><br>${k.tem}</div>`).join("")}</div>`,
+()=>`<h2>💡 Pengajaran</h2><ul class="l"><li>Pemimpin mesti adil, amanah dan bertanggungjawab.</li><li>Mesyuarat (syura) penting dalam membuat keputusan.</li><li>Al-Quran perlu dipelihara dengan sebaik-baiknya.</li><li>Perpaduan ummah mesti dijaga.</li><li>Sifat rendah diri dan berkorban seperti para khalifah patut dicontohi.</li></ul>`];
+function materi(){const n=SL.length;return bar("menu")+guide(G.materi)+`<div class="card">${SL[slideI]()}<div class="dots">${SL.map((_,i)=>`<i class="${i==slideI?"on":""}"></i>`).join("")}</div>
+<div class="nav"><button class="btn b" ${slideI==0?"disabled":""} onclick="sCl();slideI--;render()">◀ BACK</button>${slideI<n-1?`<button class="btn" onclick="sCl();slideI++;render()">NEXT ▶</button>`:`<button class="btn y" onclick="sCl();go('kuiz')">KE KUIZ 🧩</button>`}</div></div>`}
+function video(){return bar("menu")+guide(G.video)+`<div class="card"><h2>🎬 Video Pembelajaran</h2><div class="vid" id="vbox"><div>📺<br>Masukkan pautan YouTube di bawah,<br>kemudian tekan MUAT.</div></div>
+<div class="vrow"><button class="btn" onclick="vcmd('playVideo')">▶ PLAY</button><button class="btn r" onclick="vcmd('pauseVideo')">⏸ PAUSE</button></div>
+<div class="vrow"><input id="vurl" placeholder="https://www.youtube.com/watch?v=..." value="${st.vurl||""}" aria-label="Pautan YouTube"><button class="btn b" onclick="loadV()">MUAT</button></div><p id="vmsg" style="margin:6px 0 0"></p></div>`}
+function loadV(){const u=$("#vurl").value.trim(),m=u.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);if(!m){$("#vmsg").textContent="Pautan tidak sah. Gunakan pautan YouTube yang lengkap.";sNO();return}
+st.vurl=u;$("#vbox").innerHTML=`<iframe id="yt" src="https://www.youtube.com/embed/${m[1]}?enablejsapi=1&rel=0" allow="accelerometer;autoplay;encrypted-media;picture-in-picture" allowfullscreen title="Video pembelajaran"></iframe>`;$("#vmsg").textContent="Video dimuatkan. Tekan PLAY.";sOK()}
+function vcmd(c){sCl();const f=$("#yt");if(!f){$("#vmsg").textContent="Muatkan video dahulu.";return}f.contentWindow.postMessage(JSON.stringify({event:"command",func:c,args:[]}),"*")}
+function kuiz(){return bar("menu")+guide(G.kuiz)+`<div class="card"><h2>🧩 Kuiz Ekspedisi</h2><ul class="l"><li><b>Aktiviti 1:</b> Kenali Khalifah (${A1.length} soalan)</li><li><b>Aktiviti 2:</b> Benar atau Salah (${A2.length} soalan)</li><li><b>Aktiviti 3:</b> Susun Garis Masa (4 markah)</li></ul><p>Jumlah markah kuiz: <b>${MAXS}</b>. Kutip 🪙 dan lompat dengan sempurna untuk syiling bonus!</p><div class="vrow"><input id="nm" placeholder="Nama anda" maxlength="60" aria-label="Nama"><input id="kl" placeholder="Kelas" maxlength="20" aria-label="Kelas"></div><p><small>Nama, kelas dan markah dihantar kepada guru melalui Google Sheets.</small></p><div class="nav"><span></span><button class="btn" onclick="sCl();startQ()">MULA KUIZ ▶</button></div></div>`}
+function startQ(){const nm=$("#nm"),kl=$("#kl");if(nm){st.nama=nm.value.trim();st.kelas=kl.value.trim()}st.lp=0;st.score=0;st.i=0;st.q1=shuf(A1.map((_,i)=>i));st.q2=shuf(A2.map((_,i)=>i));st.ok=[];st.coin=0;st.saved=false;st.step=-1;st.lp=null;st.tgt=0;go("peta")}
+const LOK=[["Madinah","🕌",0],["Yamamah","🏜️",1],["Syam","🌴",2],["Baitulmaqdis","🕌",3],["Mesir","🔺",1],["Parsi","🏰",4],["Cyprus","⛵",5],["Afrika Utara","🐫",2],["Mekah","🕋",3],["Kufah","🌾",2],["Basrah","⚓",5],["Madinah","🕌",0]];
+const TH=[["#ffcf9a","#fff0cf","🌅"],["#6fc8ff","#d8f3ff","☀️"],["#86e0ae","#e6ffe9","☀️"],["#ff8f66","#ffd56b","🌇"],["#14305c","#5568a8","🌙"],["#43b3e6","#bdeeff","☀️"]];
+const DUN=["#e0a95a","#e5b872","#4aa36f","#c9763f","#3b4a78","#e8cf8c"];
+const pos=k=>4+k/(LOK.length-1)*92;
+function journey(step){const i=Math.min(step,LOK.length-1),l=LOK[i],t=TH[l[2]],c=DUN[l[2]];const from=st.lp==null?i:st.lp;st.lp=i;
+return `<div class="jr" style="background:linear-gradient(${t[0]},${t[1]})" role="img" aria-label="Peta pengembaraan: ${l[0]}"><div class="sun">${t[2]}</div><div class="cl c1">☁️</div><div class="cl c2">☁️</div><div class="lk2">${l[2]==5?"🌊":"🌵"}</div><div class="lk">${l[1]}</div><div class="dn"><svg viewBox="0 0 400 80" preserveAspectRatio="none"><path d="M0 80V40Q70 5 140 36T270 32T400 22V80Z" fill="${c}" opacity=".7"/><path d="M0 80V52Q90 28 190 50T400 42V80Z" fill="${c}"/></svg></div><div class="loc">📍 Menuju ${l[0]}</div><div class="trk"><div class="line"></div>${LOK.map((x,k)=>`<span class="stp ${k<=i?"on":""}" style="left:${pos(k)}%"></span>`).join("")}<div class="camel" id="cm" data-to="${pos(i)}" style="left:${pos(from)}%">🐪</div></div></div>`}
+const PT=[[50,600],[170,585],[310,555],[340,490],[230,455],[90,430],[60,360],[170,330],[310,310],[340,240],[230,200],[100,170],[250,70]];
+const OB=[["🪨","Batu besar"],["🌵","Kaktus berduri"],["🐍","Ular padang pasir"],["🌪️","Ribut pasir"],["🌊","Sungai deras"],["⛰️","Bukit curam"]];
+function cr(P){let d=`M${P[0][0]} ${P[0][1]}`;for(let i=0;i<P.length-1;i++){const a=P[i-1]||P[i],b=P[i],c=P[i+1],e=P[i+2]||c;d+=` C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c[0]} ${c[1]}`}return d}
+function peta(){const s=st.tgt,d=cr(PT);return bar("kuiz",`<span class="pill">⭐ ${st.score}</span><span class="pill">Perhentian ${s+1}/${TOTAL}</span><span class="pill" id="cpill">🪙 ${st.coin||0}</span>`)+`<div class="mapw"><svg id="mp" viewBox="0 0 400 640" role="img" aria-label="Peta pengembaraan yang berliku-liku"><g font-size="26" text-anchor="middle"><text x="60" y="30">☁️</text><text x="320" y="45">☁️</text><text x="30" y="545">🌴</text><text x="370" y="625">🌵</text><text x="35" y="260">⛰️</text><text x="368" y="385">🌴</text><text x="40" y="110">🌵</text><text x="365" y="135">⛰️</text><text x="200" y="395">🏜️</text></g><path id="pth" d="${d}" fill="none" stroke="#8a5a2b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#f3d9a0" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/><g id="dyn"></g></svg></div><div class="card ban" id="ban">🐪 Gerakkan Si Unta menuju <b>${LOK[s][0]}</b>!<br><button class="btn b" id="bk" aria-label="Undur" style="margin-top:8px;touch-action:none;user-select:none">◀</button> <button class="btn" id="fw" style="margin-top:8px;font-size:1.3rem;padding:12px 30px;touch-action:none;user-select:none">TEKAN &amp; TAHAN: JALAN ▶</button><br><small>Papan kekunci: anak panah atau ruang</small></div>`}
+function setupMap(){const p=$("#pth"),L=p.getTotalLength(),lens=[0];let last=0;
+for(let i=1;i<PT.length;i++){let best=last,bd=1e9;for(let l=last;l<=L;l+=2){const t=p.getPointAtLength(l),dd=(t.x-PT[i][0])**2+(t.y-PT[i][1])**2;if(dd<bd){bd=dd;best=l}}lens.push(best);last=best}
+const at=l=>p.getPointAtLength(l),stopL=i=>Math.max(0,lens[i]-72),s=st.tgt;
+let h=`<text x="${PT[0][0]}" y="${PT[0][1]-14}" font-size="28" text-anchor="middle">🚩</text>`;
+for(let i=1;i<PT.length;i++){const k=i-1,n=at(lens[i]),o=at(lens[i]-34),done=k<s-1;
+h+=`<circle cx="${n.x}" cy="${n.y}" r="13" fill="${done?"#e8b730":"#fff"}" stroke="#1c4e80" stroke-width="3"/><text x="${n.x}" y="${n.y+4}" font-size="12" font-weight="800" text-anchor="middle" fill="#1c4e80">${i}</text>`;
+h+=`<text x="${n.x}" y="${n.y+30}" font-size="11" font-weight="800" text-anchor="middle" fill="#1d2b3a" stroke="#fff8e0" stroke-width="3" paint-order="stroke">${LOK[k][0]}</text>`;
+if(i==PT.length-1)h+=`<text x="${n.x}" y="${n.y-24}" font-size="36" text-anchor="middle">🕌</text>`;
+h+=`<g opacity="${done?.5:1}"><text id="ob${k}" x="${o.x}" y="${o.y}" font-size="30" text-anchor="middle" dominant-baseline="central">${done?(st.ok[k]?"✅":"❌"):OB[k%6][0]}</text></g>`}
+h+=`<g id="cmg"><text font-size="32" text-anchor="middle" dominant-baseline="central">🐪</text></g>`;$("#dyn").innerHTML=h;
+const cmg=$("#cmg"),lo=s==0?20:lens[s]+24,hi=stopL(s+1)-16,to=stopL(s+1),start=stopL(s);
+const coins=[1,2,3].map(j=>lo+(hi-lo)*j/4),got=[false,false,false];
+cmg.insertAdjacentHTML("beforebegin",coins.map((c,j)=>{const t=at(c);return `<text id="cn${j}" x="${t.x}" y="${t.y-4}" font-size="22" text-anchor="middle" dominant-baseline="central">🪙</text>`}).join(""));
+let cur=start,dir=0,passed=s==0,busy=false,hop=0,lt=null,arrived=false;
+const lowB=()=>passed&&s>0?lens[s]-4:start,upd=()=>{const c=$("#cpill");if(c)c.textContent="🪙 "+st.coin};
+const place=(x,y)=>cmg.setAttribute("transform",`translate(${x} ${y-16})`);
+const bind=(id,d)=>{const b=$(id);if(!b)return;b.addEventListener("pointerdown",e=>{e.preventDefault();dir=d});["pointerup","pointerleave","pointercancel"].forEach(n=>b.addEventListener(n,()=>{dir=0}))};
+const ctl=m=>{const b=$("#ban");if(!b)return;b.innerHTML=`${m}<br><button class="btn b" id="bk" aria-label="Undur">◀</button> <button class="btn" id="fw">JALAN ▶</button> <button class="btn y" id="jp">LOMPAT ⤴</button><br><small>Papan kekunci: ← → untuk jalan, ↑ atau ruang untuk lompat</small>`;bind("#fw",1);bind("#bk",-1);$("#jp").onclick=()=>jump()};
+const kd=e=>{const k=e.key;if(k==="ArrowRight"||k==="d"){dir=1;e.preventDefault()}else if(k==="ArrowLeft"||k==="a")dir=-1;else if(k==="ArrowUp"||k==="w"||k===" "){e.preventDefault();jump()}},ku=()=>{dir=0};
+const rmL=()=>{document.removeEventListener("keydown",kd);document.removeEventListener("keyup",ku)};
+document.addEventListener("keydown",kd);document.addEventListener("keyup",ku);
+const jump=()=>{if(busy||arrived)return;if(!passed)leap();else if(!hop){hop=performance.now();beep(600,.08)}};
+const leap=()=>{busy=true;dir=0;beep(500,.12);const a=cur,b=lens[s]-4,t0=performance.now(),ok=st.ok[s-1];
+const step=()=>{const k=Math.min(1,(performance.now()-t0)/850);cur=a+(b-a)*k;const q=at(cur);place(q.x,q.y-Math.sin(Math.PI*k)*62);
+if(k<1)return requestAnimationFrame(step);busy=false;passed=true;cur=b;const o=$("#ob"+(s-1));if(o)o.textContent=ok?"✅":"❌";
+if(ok){st.coin++;upd();sOK();confetti();ctl("✨ <b>Lompat sempurna!</b> +1 🪙 bonus. Kutip syiling dan teruskan jalan.")}else{sNO();ctl("💥 <b>Tersadung!</b> Jawapan tadi salah, tiada bonus. Teruskan jalan.")}};
+requestAnimationFrame(step)};
+const arrive=()=>{rmL();const o=$("#ob"+s);if(o)o.classList.add("shk");beep(240,.25,"square");const b=$("#ban");if(b)b.innerHTML=`⚠️ <b>Halangan:</b> ${OB[s%6][1]} menghalang jalan ke ${LOK[s][0]}!<br>Jawab soalan untuk bersedia melompatinya.<br><button class="btn" style="margin-top:8px" onclick="sCl();mulaSoal()">HADAPI HALANGAN ⚔️</button>`};
+const fr=ts=>{if(!document.body.contains(cmg)){rmL();return}if(lt===null)lt=ts;const dt=Math.min(50,ts-lt);lt=ts;
+if(dir&&passed&&!busy){cur=Math.max(lowB(),Math.min(to,cur+dir*dt*.12));if(cur>=to){arrived=true;dir=0}}
+coins.forEach((c,j)=>{if(!got[j]&&cur>=c&&passed){got[j]=true;st.coin++;beep(900,.08);const e=$("#cn"+j);if(e)e.remove();upd()}});
+if(!busy){const q=at(cur);let y=q.y;if(hop){const k=(performance.now()-hop)/550;if(k>=1)hop=0;else y-=Math.sin(Math.PI*k)*38}place(q.x,y+(dir&&!hop?Math.sin(ts/60)*3:0))}
+if(arrived){arrive();return}requestAnimationFrame(fr)};
+place(at(cur).x,at(cur).y);st.lp=s;
+ctl(passed?`🐪 Kutip 🪙 dan jalan menuju <b>${LOK[s][0]}</b>!`:`🚧 Tekan <b>LOMPAT</b> untuk melepasi ${OB[(s-1)%6][1]}!`);
+requestAnimationFrame(fr)}
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const csv=rows=>"Nama,Kelas,Skor,Maksimum,Syiling,Masa\n"+rows.map(r=>[r.nama,r.kelas,r.skor,r.maks,r.syiling,r.masa].map(v=>{v=String(v==null?"":v);if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}).join(",")).join("\n");
+function dl(rows){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv(rows)],{type:"text/csv"}));a.download="keputusan-ekspedisi.csv";a.click()}
+const csvMe=()=>dl([st.row]);
+const SCRIPT_URL="TAMPAL_URL_APPS_SCRIPT_DI_SINI";
+async function saveRes(){if(st.saved)return;st.saved=true;const row={nama:st.nama||"Murid",kelas:st.kelas||"",skor:st.score,maks:MAXS,syiling:st.coin||0,masa:new Date().toISOString()};st.row=row;const m=()=>$("#svmsg");
+try{if(!SCRIPT_URL.startsWith("https://"))throw 0;await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(row)});if(m())m().textContent="✅ Keputusan telah dihantar kepada guru."}
+catch(e){if(m())m().innerHTML=`Keputusan tidak dapat dihantar. <button class="btn b" onclick="csvMe()">📥 Muat turun CSV</button>`}}
+async function chkGuru(){}
+function guru(){return bar("home")+`<div class="card"><h2>👩‍🏫 Keputusan Murid</h2><div id="gt" style="overflow-x:auto">Memuatkan…</div><p id="gm"></p><button class="btn" onclick="gcsv()">📥 MUAT TURUN CSV (untuk Google Sheets)</button></div>`}
+let GR=[];
+async function loadGuru(){const t=$("#gt");try{const db=await claude.use("db");if(!db)throw 0;const sn=await db.collection("hasil").get();GR=sn.docs.map(d=>d.data()).sort((a,b)=>String(b.masa).localeCompare(String(a.masa)));
+t.innerHTML=GR.length?`<table style="border-collapse:collapse;width:100%"><tr>${["Nama","Kelas","Skor","Syiling"].map(h=>`<th style="text-align:left;padding:4px 8px">${h}</th>`).join("")}</tr>${GR.map(r=>`<tr><td style="padding:4px 8px">${esc(r.nama)}</td><td style="padding:4px 8px">${esc(r.kelas)}</td><td style="padding:4px 8px">${esc(r.skor)}/${esc(r.maks)}</td><td style="padding:4px 8px">${esc(r.syiling)}</td></tr>`).join("")}</table>`:"Belum ada keputusan."}catch(e){t.textContent="Data tidak dapat dimuatkan."}}
+const gcsv=()=>dl(GR,"#gm");
+const hd=(t)=>{const step=st.step||0;return bar("kuiz",`<span class="pill">⭐ ${st.score}</span><div class="prog" title="Kemajuan"><i style="width:${step/TOTAL*100}%"></i></div><span class="pill">${Math.min(step+1,TOTAL)}/${TOTAL}</span>`)+journey(step)+`<h2>${t}</h2>`};
+function a1(){const n=st.i,q=A1[st.q1[n]];st.step=n;st.done=false;st.opts=shuf([0,1,2,3]);
+return hd("Aktiviti 1: Kenali Khalifah")+`<div class="card"><div class="clue">🔎 ${q[0]}</div><div class="q" style="margin-top:12px">Siapakah khalifah ini?</div><div class="opts">${st.opts.map(o=>`<button class="opt" onclick="ans1(this,${o})"><span aria-hidden="true">${K[o].ik}</span> ${NAMA[o]}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="nav"><span></span><button class="btn" id="nx" disabled onclick="sCl();nx1()">NEXT ▶</button></div></div>`}
+function ans1(b,o){if(st.done)return;st.done=true;const q=A1[st.q1[st.i]],ok=o===q[1];fb(b,ok,ok?"Tahniah! Jawapan tepat.":`Belum tepat. Jawapan betul: ${NAMA[q[1]]}.`);document.querySelectorAll(".opt").forEach((e,i)=>{if(st.opts[i]===q[1])e.classList.add("ok")});st.ok[st.step]=ok;if(ok)st.score++}
+function fb(b,ok,msg){b.classList.add(ok?"ok":"no");ok?(sOK(),confetti()):sNO();const f=$("#fb");f.className="fb show "+(ok?"ok":"no");f.textContent=(ok?"✅ ":"❌ ")+msg;$("#nx").disabled=false;$("#nx").focus()}
+function nx1(){adv()}
+function adv(){st.tgt=st.step+1;go("peta")}
+function mulaSoal(){const s=st.tgt;if(s<A1.length){st.i=s;go("a1")}else if(s<A1.length+A2.length){st.i=s-A1.length;go("a2")}else go("a3")}
+function a2(){const q=A2[st.q2[st.i]];st.step=A1.length+st.i;st.done=false;
+return hd("Aktiviti 2: Benar atau Salah")+`<div class="card"><div class="clue">📜 ${q[0]}</div><div class="tf"><button class="btn" style="font-size:1.4rem" onclick="ans2(this,1)">✔ BENAR</button><button class="btn r" style="font-size:1.4rem" onclick="ans2(this,0)">✖ SALAH</button></div><div class="fb" id="fb"></div><div class="nav"><span></span><button class="btn" id="nx" disabled onclick="sCl();nx2()">NEXT ▶</button></div></div>`}
+function ans2(b,v){if(st.done)return;st.done=true;const q=A2[st.q2[st.i]],ok=v===q[1];st.ok[st.step]=ok;if(ok)st.score++;fb(b,ok,ok?"Pujian! "+q[2]:q[2])}
+function nx2(){adv()}
+function a3(){st.step=A1.length+A2.length;st.slots=[null,null,null,null];st.pool=shuf([0,1,2,3]);st.sel=null;st.checked=false;
+return hd("Aktiviti 3: Susun Garis Masa")+`<div class="card"><p class="q">Susun empat khalifah mengikut urutan pemerintahan. Seret kad ke petak, atau ketik kad kemudian ketik petak.</p><div class="slots" id="slots"></div><div class="pool" id="pool"></div><div class="fb" id="fb"></div><div class="nav"><button class="btn y" onclick="sCl();go('a3')">ULANG SUSUN</button><button class="btn" id="chk" onclick="chk3()">SEMAK ✔</button><button class="btn b" id="nx" style="display:none" onclick="sCl();go('hasil')">KEPUTUSAN ▶</button></div></div>`}
+const short=i=>NAMA[i].replace("Saidina ","").replace(" RA","");
+function initA3(){draw3()}
+function draw3(){$("#slots").innerHTML=st.slots.map((v,i)=>`<div class="slot ${st.res?st.res[i]?"ok":"no":""}" tabindex="0" data-i="${i}" ondragover="event.preventDefault()" ondrop="drop(event,${i})" onclick="clk(${i})"><em>${i+1}</em>${v===null?"":short(v)}</div>`).join("");
+$("#pool").innerHTML=st.pool.map(v=>`<button class="chip ${st.sel===v?"sel":""}" draggable="true" ondragstart="event.dataTransfer.setData('t',${v});st.sel=${v}" onclick="st.sel=st.sel===${v}?null:${v};sCl();draw3()">${short(v)}</button>`).join("")}
+function put(i,v){if(st.checked)return;const old=st.slots[i];if(old!==null)st.pool.push(old);st.slots[i]=v;st.pool=st.pool.filter(x=>x!==v);st.sel=null;sCl();draw3()}
+function clk(i){if(st.checked)return;if(st.sel!==null)put(i,st.sel);else if(st.slots[i]!==null){st.pool.push(st.slots[i]);st.slots[i]=null;sCl();draw3()}}
+function drop(e,i){e.preventDefault();put(i,+e.dataTransfer.getData("t"))}
+function chk3(){if(st.slots.includes(null)){const f=$("#fb");f.className="fb show no";f.textContent="Letakkan keempat-empat khalifah dahulu.";sNO();return}
+st.checked=true;st.res=st.slots.map((v,i)=>v===i);const c=st.res.filter(Boolean).length;st.score+=c;st.a3=c;st.ok[st.step]=c==4;draw3();
+const f=$("#fb");f.className="fb show "+(c==4?"ok":"no");f.textContent=c==4?"🎉 Hebat! Urutan anda betul: Abu Bakar, Umar, Uthman, Ali.":`Anda betul ${c}/4. Urutan sebenar: Abu Bakar, Umar, Uthman, Ali.`;c==4?(sOK(),confetti()):sNO();$("#chk").style.display="none";$("#nx").style.display="";st.res=null}
+function hasil(){setTimeout(saveRes,50);const s=st.score,p=s/MAXS,stars=p>=.85?3:p>=.6?2:p>=.3?1:0;if(stars>=2)setTimeout(confetti,300);
+return bar("kuiz")+journey(TOTAL)+`<div class="card hero"><h2>🏁 Keputusan Akhir</h2><div class="big">${s} / ${MAXS}</div><div class="stars" aria-label="${stars} bintang">${"⭐".repeat(stars)}${"☆".repeat(3-stars)}</div><p>${p>=.85?"MasyaAllah! Anda pakar Khulafa’ al-Rasyidin!":p>=.6?"Bagus! Baca semula MATERI untuk penuhkan lagi ilmu.":"Jangan putus asa. Baca MATERI dan cuba lagi."}</p>
+<p>🪙 Syiling dikutip: <b>${st.coin||0}</b></p><p id="svmsg"></p><div class="nav" style="justify-content:center"><button class="btn" onclick="sCl();startQ()">🔄 MAIN SEMULA</button><button class="btn b" onclick="sCl();slideI=0;go('materi')">📚 BACA MATERI</button><button class="btn y" onclick="go('home')">🏠 HOME</button></div></div>`}
+render();
+</script>
+</body>
+</html>
