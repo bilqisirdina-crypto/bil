@@ -213,7 +213,7 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;"
 const csv=rows=>"Nama,Kelas,Skor,Maksimum,Syiling,Masa\n"+rows.map(r=>[r.nama,r.kelas,r.skor,r.maks,r.syiling,r.masa].map(v=>{v=String(v==null?"":v);if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}).join(",")).join("\n");
 function dl(rows){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv(rows)],{type:"text/csv"}));a.download="keputusan-ekspedisi.csv";a.click()}
 const csvMe=()=>dl([st.row]);
-const SCRIPT_URL="https://script.google.com/macros/s/AKfycbzurHsJGSqE-uVVy4mRrsXOlQ0w0qEHIwMIdrQhn96ZV8VK3DAtcew9GdZ0DDPQ0jiL/exec";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwztliSZbQAk6kB4IA3GH1RmgzdfJ_6JkIXII6KaREz8rtRyJfU95zHT-PJFSXy3Sv6/exec";
 async function saveRes(){if(st.saved)return;st.saved=true;const row={nama:st.nama||"Murid",kelas:st.kelas||"",skor:st.score,maks:MAXS,syiling:st.coin||0,masa:new Date().toISOString()};st.row=row;const m=()=>$("#svmsg");
 try{if(!SCRIPT_URL.startsWith("https://"))throw 0;await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(row)});if(m())m().textContent="✅ Keputusan telah dihantar kepada guru."}
 catch(e){if(m())m().innerHTML=`Keputusan tidak dapat dihantar. <button class="btn b" onclick="csvMe()">📥 Muat turun CSV</button>`}}
